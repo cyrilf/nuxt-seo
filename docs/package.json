@@ -36,7 +36,7 @@
     "clsx": "^2.1.1",
     "consola": "^3.2.3",
     "markdownlint-cli": "^0.42.0",
-    "nuxt": "^3.13.2",
+    "nuxt": "^4.0.1",
     "nuxt-build-cache": "^0.1.1",
     "nuxt-content-twoslash": "^0.1.1",
     "nuxt-lodash": "^2.5.3",
